@@ -1,0 +1,33 @@
+.funding-logos-band { padding-block: 28px; background: #fff; box-shadow: 0 1px 0 var(--line); }
+.funding-logos { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px 40px; margin-block: 0; padding: 0; list-style: none; }
+.funding-logos li { display: grid; place-items: center; width: 160px; height: 80px; }
+.funding-logos img { width: auto; max-width: 100%; height: auto; max-height: 72px; object-fit: contain; }
+.funded-projects { display: grid; gap: 24px; }
+.funded-projects.is-archive { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.funded-project { position: relative; padding: 32px; border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-card); overflow: hidden; }
+.funded-project::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 6px; background: var(--accent); }
+.funded-project h3 { margin: 0 0 14px; color: var(--accent-dark); font-size: clamp(21px, 2vw, 26px); line-height: 1.25; }
+.funded-project > p { margin: 0 0 12px; color: var(--ink-2); }
+.funded-project > p strong { color: var(--ink); }
+.funded-period { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 10px; padding: 4px 12px; border-radius: var(--radius-sm); background: var(--giallo); color: var(--ink); font-size: 14px; font-weight: 800; }
+.funded-list { margin: 18px 0; }
+.funded-list h4 { margin: 0 0 8px; color: var(--ink); font-family: var(--font-body); font-size: 16px; font-weight: 800; }
+.funded-list ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; margin: 0; padding-left: 20px; color: var(--ink-2); }
+.funded-list li::marker { color: var(--accent); }
+.funded-facts { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+.funded-facts > div { padding: 10px 16px; border-radius: 14px; background: var(--accent-tint); }
+.funded-facts dt { color: var(--ink-2); font-size: 13px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.funded-facts dd { margin: 0; color: var(--ink); font-weight: 800; }
+.funded-references { margin: 16px 0 8px; border-radius: 14px; background: var(--bg-alt); }
+.funded-references summary { min-height: 44px; padding: 12px 16px; color: var(--blue); font-weight: 800; cursor: pointer; }
+.funded-references p { margin: 0; padding: 0 16px 16px; color: var(--ink-2); font-size: 15px; }
+.funded-projects.is-archive .funded-list ul { grid-template-columns: 1fr; }
+
+@media (max-width: 900px) {
+  .funded-projects.is-archive { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .funded-project { padding: 24px 20px 24px 24px; }
+  .funded-list ul { grid-template-columns: 1fr; }
+  .funding-logos li { width: 120px; height: 64px; }
+}

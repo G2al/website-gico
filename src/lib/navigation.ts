@@ -1,16 +1,17 @@
-import { BadgeCheck, BookOpen, Briefcase, FileText, GraduationCap, HandHeart, HeartHandshake, House, Images, Languages, Monitor, type LucideIcon } from "lucide-react";
+import { Landmark, BadgeCheck, BookOpen, Briefcase, FileText, GraduationCap, HandHeart, HeartHandshake, House, Images, Languages, Monitor, type LucideIcon } from "lucide-react";
 
 // Built pages stay local; other destinations use the original site until rebuilt.
 const localPages = new Set([
   "/gico/", "/centro-sociale-polifunzionale/", "/centro-di-formazione/", "/autorizzazioni-e-certificazioni/", "/bilancio-sociale/",
   "/area-attivita/formazione-universitaria/", "/area-attivita/corsi-di-formazione-professionale/",
-  "/area-attivita/certificazioni-informatiche/", "/area-attivita/certificazioni-linguistiche/", "/area-attivita/altre-attivita-formative/",
+  "/area-attivita/certificazioni-informatiche/", "/area-attivita/certificazioni-linguistiche/", "/area-attivita/altre-attivita-formative/", "/area-attivita/formazione-finanziata/",
   "/servizi-centro-sociale/", "/gallery/", "/richiedi-informazioni/",
   "/par-gol/", "/news/", "/contatti-cooperativa/",
 ]);
 export const originalPage = (path: string) => localPages.has(path) || path.startsWith("/corsi/") ? path.replace(/\/$/, "") : `https://www.gicocoop.it${path}`;
 
 export const trainingLinks = [
+  { label: "Formazione Finanziata", href: originalPage("/area-attivita/formazione-finanziata/") },
   { label: "Formazione Professionale", href: originalPage("/area-attivita/corsi-di-formazione-professionale/") },
   { label: "Formazione Universitaria e Post-universitaria", href: originalPage("/area-attivita/formazione-universitaria/") },
   { label: "Certificazioni Informatiche", href: originalPage("/area-attivita/certificazioni-informatiche/") },
@@ -30,7 +31,8 @@ export type NavigationItem =
   };
 
 const trainingDetails = [
-  { description: "Corsi finanziati e autofinanziati, qualifiche regionali", icon: Briefcase },
+  { description: "PAR GOL, Autoimpiego, Crescere Green e archivio", icon: Landmark },
+  { description: "Corsi autofinanziati, qualifiche regionali, rate e tutor", icon: Briefcase },
   { description: "Lauree, master, alta formazione, scuola e PA", icon: GraduationCap },
   { description: "CERTIPASS, PEKIT, EQIA e ISORS", icon: Monitor },
   { description: "Test centre British Institutes e corsi Cambridge", icon: Languages },

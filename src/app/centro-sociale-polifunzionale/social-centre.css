@@ -19,3 +19,16 @@
 
 .centre-videos-title { margin: 0 0 24px; font-size: 24px; text-align: center; }
 .centre-videos-title::after { content: ""; display: block; width: 48px; height: 5px; margin: 10px auto 0; border-radius: 5px; background: var(--giallo); }
+
+.principle-lead { margin-bottom: 28px; }
+.strengths { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 48px; align-items: center; }
+.strengths h2 { margin: 0 0 16px; font-size: clamp(30px, 3.2vw, 44px); }
+.strengths-title { margin: 0 0 12px; color: var(--azzurro-dark); font-size: 22px; }
+.centre-quote { position: relative; margin: 0; padding: 40px 36px 36px; border-radius: var(--radius-lg); background: var(--azzurro-dark); color: #fff; box-shadow: var(--shadow-hover); }
+.centre-quote::before { content: "“"; position: absolute; top: -26px; left: 24px; color: var(--giallo); font-family: var(--font-heading); font-size: 110px; line-height: 1; }
+.centre-quote p { margin: 0; font-family: var(--font-heading); font-size: clamp(20px, 2vw, 26px); font-weight: 600; line-height: 1.4; }
+.objectives { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.objectives li { display: flex; align-items: center; gap: 16px; padding: 20px 24px; border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-card); font-size: 18px; font-weight: 700; }
+.objectives span { display: grid; place-items: center; flex: 0 0 44px; height: 44px; border-radius: 50%; background: var(--giallo); color: var(--ink); font-family: var(--font-heading); font-weight: 600; }
+@media (max-width: 900px) { .strengths { grid-template-columns: 1fr; gap: 40px; } }
+@media (max-width: 600px) { .objectives { grid-template-columns: 1fr; } .objectives li { font-size: 16px; padding: 16px 18px; } .centre-quote { padding: 34px 22px 26px; } }

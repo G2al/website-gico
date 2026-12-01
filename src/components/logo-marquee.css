@@ -23,3 +23,5 @@
   .logo-marquee-group { width: 100%; padding: 0 var(--gutter); flex-wrap: wrap; justify-content: center; gap: 20px 28px; }
   .logo-marquee-group[aria-hidden="true"] { display: none; }
 }
+.logo-marquee-item.is-dark { border-radius: 14px; background: var(--blue-dark); }
+.logo-marquee-item.is-dark .logo-marquee-image { padding: 10px; }

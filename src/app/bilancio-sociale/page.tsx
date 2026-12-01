@@ -6,7 +6,7 @@ import "./social-report.css";
 
 export const metadata: Metadata = {
   title: "Bilancio Sociale | GiCo",
-  description: "Consulta e scarica il Bilancio Sociale 2024 pubblicato da GiCo Società Cooperativa Sociale – Impresa Sociale.",
+  description: "Consulta e scarica il Bilancio Sociale 2025 pubblicato da GiCo Società Cooperativa Sociale – Impresa Sociale.",
 };
 
 export default function SocialReportPage() {

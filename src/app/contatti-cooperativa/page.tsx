@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Building, MapPin } from "lucide-react";
 import { InstitutionalPage } from "@/components/institutional-page";
 import { RequestForm } from "@/components/request-form";
 import { ContactMap } from "@/components/contact-map";
+import { AreaContacts } from "@/components/area-contacts";
 import { gicoContact } from "@/lib/gico-contact";
 import "./contact-page.css";
 
-export const metadata: Metadata = { title: "Contatti | GiCo", description: "Contatta GiCo a Trentola Ducenta: indirizzo, telefono, WhatsApp, email, PEC e informazioni per raggiungere la sede di Via Ambra 41/bis." };
+export const metadata: Metadata = { title: "Contatti | GiCo", description: "Contatta GiCo a Trentola Ducenta: indirizzo, telefono, WhatsApp, email, PEC e informazioni per raggiungere la sede di Terza traversa Via Ambra 8-10." };
 
-const directionsUrl = "https://www.google.com/maps/search/?api=1&query=GiCo%20Via%20Ambra%2041%20bis%20Trentola%20Ducenta";
+const directionsUrl = gicoContact.directionsUrl;
 
 export default function ContactPage() {
   return <InstitutionalPage
@@ -22,7 +23,7 @@ export default function ContactPage() {
     <section id="recapiti" className="section" aria-labelledby="recapiti-title">
       <div className="wrap">
         <div className="section-head" data-reveal><h2 id="recapiti-title">Recapiti</h2></div>
-        <div className="contact-details" data-reveal>
+        <div className="contact-general" data-reveal>
           <div className="card is-accent">
             <MapPin size={22} aria-hidden="true" />
             <h3>Sede legale e operativa</h3>
@@ -30,24 +31,16 @@ export default function ContactPage() {
             <a className="text-link" href={directionsUrl} target="_blank" rel="noopener noreferrer">Indicazioni stradali<span className="visually-hidden"> (si apre in una nuova scheda)</span></a>
           </div>
           <div className="card is-accent">
-            <Phone size={22} aria-hidden="true" />
-            <h3>Telefono e WhatsApp</h3>
+            <Building size={22} aria-hidden="true" />
+            <h3>Cooperativa – Recapiti generali</h3>
             <ul>
               <li><span>Telefono/Fax</span><a href={gicoContact.phoneHref}>{gicoContact.phone}</a></li>
-              <li><span><MessageCircle size={15} aria-hidden="true" /> WhatsApp</span><a href={gicoContact.whatsappHref} target="_blank" rel="noopener noreferrer">{gicoContact.whatsapp}<span className="visually-hidden"> (si apre in una nuova scheda)</span></a></li>
+              <li><span>E-mail</span><a href={`mailto:${gicoContact.email}`}>{gicoContact.email}</a></li>
+              <li><span>PEC</span><a href={`mailto:${gicoContact.pec}`}>{gicoContact.pec}</a></li>
             </ul>
           </div>
-          <div className="card is-accent">
-            <Mail size={22} aria-hidden="true" />
-            <h3>Email</h3>
-            <ul>{gicoContact.departmentEmails.map(email => <li key={email.address}><span>{email.label}</span><a href={`mailto:${email.address}`}>{email.address}</a></li>)}</ul>
-          </div>
-          <div className="card is-accent">
-            <Mail size={22} aria-hidden="true" />
-            <h3>PEC</h3>
-            <ul>{gicoContact.pecAddresses.map(address => <li key={address}><a href={`mailto:${address}`}>{address}</a></li>)}</ul>
-          </div>
         </div>
+        <div data-reveal data-reveal-delay="60"><AreaContacts /></div>
       </div>
     </section>
 

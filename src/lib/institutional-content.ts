@@ -1,3 +1,5 @@
+import { logos } from "./logos";
+
 // Original wording: https://www.gicocoop.it/centro-sociale-polifunzionale/.
 export const socialValues = [
   { title: "Eguaglianza", description: "Assicuriamo un’assistenza appropriata a tutti, senza distinzioni." },
@@ -16,7 +18,7 @@ export const certificates = [
   { title: "ISO/IEC 27001:2022", description: "Ente di Formazione Professionale", href: "/documents/iso-27001-formazione.pdf", source: "https://www.gicocoop.it/wp-content/uploads/2024/05/GICO-S.C.S.-27001-IAS.pdf" },
 ] as const;
 
-export const socialReport = { year: 2024, href: "/documents/bilancio-sociale-2024.pdf", source: "https://www.gicocoop.it/wp-content/uploads/2025/07/bilancio-sociale_2024_GiCo_ok.pdf" } as const;
+export const socialReport = { year: 2025, href: "/documents/bilancio-sociale-2025.pdf", source: "https://www.gicocoop.it/wp-content/uploads/2026/10/Bilancio_Sociale_2025_GiCo.pdf" } as const;
 
 // Texts supplied by GiCo (October 2026).
 export const centreNames = {
@@ -29,6 +31,7 @@ export const timeline = [
   { year: "2005", title: "L’accreditamento regionale", text: "La Regione Campania accredita il Centro “Edoardo Apicella” per la formazione professionale. All’orientamento si affianca la formazione vera e propria: nascono i primi percorsi professionalizzanti, finanziati e autofinanziati." },
   { year: "2007", title: "Il primo passo nell’assistenza", text: "La cooperativa apre il suo secondo ambito di impegno: l’assistenza sociale e socio-sanitaria. Gli ospiti vengono accolti in struttura o seguiti a domicilio, nelle loro case, grazie anche al contributo dei giovani del servizio civile. È qui che la vocazione sociale di GiCo prende forma concreta." },
   { year: "2013", title: "Nascono “Le Perle Preziose”", text: "L’esperienza maturata nell’assistenza si traduce in una struttura dedicata: il Centro Sociale Polifunzionale per Disabili “Le Perle Preziose”, autorizzato dall’Ufficio di Piano (prot. n. 506 del 6 giugno 2013). Un luogo pensato per l’accoglienza, i laboratori, la socializzazione e l’inclusione." },
+  { year: "2014", title: "Le convenzioni con le università telematiche", text: "Il Centro “Edoardo Apicella” avvia le convenzioni con università telematiche: da allora accompagna studenti e professionisti nella scelta e nel percorso di corsi di laurea, master, perfezionamenti e alta formazione." },
   { year: "2018", title: "Cogestore dei progetti di Budget di Salute", text: "GiCo diventa cogestore dei PTRI/BdS, i Progetti Terapeutico-Riabilitativi Individualizzati sostenuti da Budget di Salute. Un riconoscimento che rafforza il ruolo del Centro nella rete dei servizi territoriali e nella costruzione di percorsi personalizzati per le persone con disabilità." },
   { year: "Oggi", title: "Due realtà, una stessa missione", text: "Il Centro “Edoardo Apicella” accompagna studenti, lavoratori e persone in cerca di occupazione con formazione professionale, collaborazioni con università telematiche per lauree, master e alta formazione, e con enti nazionali per le certificazioni informatiche (CERTIPASS, PEKIT – Fondazione Sviluppo Europa, EQIA – già IDPASS, ISORS) e linguistiche (British Institutes, preparazione alle certificazioni Cambridge). Il Centro “Le Perle Preziose” continua a essere uno spazio di accoglienza, crescita e partecipazione alla vita della comunità. Due percorsi diversi, uniti dalla centralità della persona." },
 ] as const;
@@ -109,12 +112,32 @@ export const trainingCentre = {
 // Distinguishes accreditations, authorised centres and agreements, as requested by GiCo.
 export const trainingRecognitions = {
   centres: [
-    { name: "CERTIPASS", text: "Ei-Center dal 10/03/2015 per il rilascio dei corsi CERTIPASS e delle certificazioni EIPASS." },
-    { name: "PEKIT – Fondazione Sviluppo Europa", text: "PEKIT Center dal 27/03/2021 per il rilascio delle certificazioni informatiche PEKIT." },
-    { name: "EQIA (già IDPASS), gestore INTERTEK", text: "EQIA Point dal 2026." },
-    { name: "British Institutes", text: "Test centre autorizzato per corsi e certificazioni di lingua inglese." },
+    { name: "CERTIPASS – EIPASS", text: "Ei-Center dal 10/03/2015 per il rilascio dei corsi CERTIPASS e delle certificazioni EIPASS.", logo: logos.eipass },
+    { name: "PEKIT – Fondazione Sviluppo Europa", text: "PEKIT Center dal 27/03/2021 per il rilascio delle certificazioni informatiche PEKIT.", logo: logos.pekit },
+    { name: "EQIA (già IDPASS), gestore INTERTEK", text: "EQIA Point dal 2026.", logo: logos.eqia },
+    { name: "British Institutes", text: "Authorized Test Centre – Registration Number: 625, per corsi e certificazioni di lingua inglese.", logo: logos.british },
   ],
   agreements: [
-    { name: "ISORS", text: "Convenzione per le certificazioni informatiche." },
+    { name: "ISORS", text: "Convenzione dal 2026 per le certificazioni informatiche.", logo: logos.isors, extraLogos: [logos.isorsCert] },
+  ],
+} as const;
+
+// Principles supplied by GiCo (December 2026) for the Centro Sociale page.
+export const socialPrinciples = {
+  inclusion: {
+    title: "Normalizzazione e inclusione delle persone fragili e con disabilità",
+    text: "Promuoviamo la partecipazione alla vita quotidiana e sociale, superiamo stereotipi e pregiudizi, valorizziamo le capacità individuali e favoriamo esperienze di vita ordinaria nella comunità.",
+    summary: "È il principio che affianca e orienta i nostri valori di sempre: eguaglianza, imparzialità, efficienza ed efficacia, accoglienza, continuità e partecipazione.",
+  },
+  personalisation: {
+    title: "Personalizzazione degli interventi e centralità della persona",
+    text: "Attività, metodologie e strategie educative, assistenziali e relazionali vengono adattate alle caratteristiche, ai bisogni, alle potenzialità e alle inclinazioni di ogni singola persona.",
+  },
+  quote: "Non è la persona a doversi adattare alle attività, ma sono le attività e le strategie a essere costruite intorno alla persona.",
+  objectives: [
+    "Promuovere la partecipazione delle persone fragili e con disabilità alla vita quotidiana e sociale.",
+    "Superare stereotipi e pregiudizi.",
+    "Valorizzare le capacità individuali di ciascuno.",
+    "Favorire esperienze di vita ordinaria nella comunità.",
   ],
 } as const;

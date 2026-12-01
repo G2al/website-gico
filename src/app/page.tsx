@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { SiteHeader } from "@/components/site-header";
 import { HomeHero } from "@/components/home-hero";
+import { OpenDayBanner } from "@/components/open-day-banner";
 import { PerleSection } from "@/components/perle-section";
 import { GalleryStrip } from "@/components/gallery-strip";
 import { TrainingSection } from "@/components/training-section";
@@ -18,6 +19,7 @@ export default function Home() {
       <a className="skip-link" href="#contenuto">Vai al contenuto</a>
       <SiteHeader />
       <main id="contenuto">
+        <OpenDayBanner />
         <HomeHero />
         <PerleSection />
         <GalleryStrip />

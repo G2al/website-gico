@@ -4,7 +4,7 @@
 .training-ring { bottom: 140px; left: -30px; width: 120px; height: 120px; opacity: 0.6; }
 .training-sparkle { top: 90px; right: 30%; width: 40px; height: 40px; }
 .training-section .section-head h2 { font-size: clamp(38px, 4.4vw, 60px); }
-.training-areas { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
+.training-areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
 .training-areas > li { display: flex; min-width: 0; }
 .training-area { width: 100%; color: var(--ink); }
 .training-section .training-area h3 { color: var(--ink); font-size: 18px; }

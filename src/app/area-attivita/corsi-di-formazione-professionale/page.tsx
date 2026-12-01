@@ -33,8 +33,8 @@ export default function ProfessionalTrainingPage() {
             <div className="card is-accent">
               <span className="offer-icon" aria-hidden="true"><Landmark size={22} strokeWidth={1.7} /></span>
               <h3>Formazione finanziata</h3>
-              <p>Percorsi realizzati nell’ambito di programmi e avvisi pubblici, come il programma PAR GOL – Garanzia di Occupabilità dei Lavoratori.</p>
-              <a className="text-link" href={originalPage("/par-gol/")}>Scopri PAR GOL</a>
+              <p>Percorsi gratuiti realizzati nell’ambito di programmi pubblici: PAR GOL, Progetto Autoimpiego, Crescere Green e altri.</p>
+              <a className="text-link" href={originalPage("/area-attivita/formazione-finanziata/")}>Scopri la formazione finanziata</a>
             </div>
           </li>
           <li data-reveal data-reveal-delay="60">

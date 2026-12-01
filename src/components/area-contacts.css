@@ -1,0 +1,26 @@
+.area-contacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.area-contacts.is-single { grid-template-columns: minmax(0, 1fr); }
+.area-contact { position: relative; display: flex; flex-direction: column; padding: 28px; border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-card); overflow: hidden; }
+.area-contact::before { content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: var(--accent); }
+.area-contact header { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.area-contact h3 { margin: 0; color: var(--accent-dark); font-size: 20px; line-height: 1.3; }
+.area-contact-icon { display: grid; place-items: center; flex: 0 0 48px; height: 48px; border-radius: 14px; background: var(--giallo); color: var(--ink); }
+.area-contact ul { margin: 0 0 20px; padding: 0; list-style: none; }
+.area-contact li { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.area-contact li > svg { flex-shrink: 0; margin-top: 3px; color: var(--accent); }
+.area-contact li > span { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.area-contact small { color: var(--ink-2); font-size: 14px; }
+.area-contact li a { color: var(--blue); font-weight: 800; }
+.area-contact li a:hover { text-decoration: underline; text-decoration-color: var(--giallo); text-underline-offset: 4px; }
+.area-contact .whatsapp-button { align-self: flex-start; margin-top: auto; }
+.arrow-link.whatsapp-button { border-color: #0f7a3f; background: #0f7a3f; color: #fff; }
+.arrow-link.whatsapp-button:hover { border-color: #0b6533; background: #0b6533; }
+:is(.section-dark, .section-perle, .section-apicella) .arrow-link.whatsapp-button { border-color: #0f7a3f; background: #0f7a3f; color: #fff; }
+
+@media (max-width: 800px) {
+  .area-contacts { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .area-contact { padding: 24px 20px; }
+  .area-contact .whatsapp-button { align-self: stretch; }
+}

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { Mail, Phone } from "lucide-react";
+import { Mail, MessageCircle, Phone } from "lucide-react";
 import { InstitutionalPage } from "@/components/institutional-page";
 import { ArrowLink } from "@/components/arrow-link";
 import { courses, findCourse, type CourseCategory } from "@/lib/courses";
@@ -54,6 +54,7 @@ export default async function CoursePage({ params }: PageProps<"/corsi/[slug]">)
             <ul>
               <li><a href={`mailto:${gicoContact.trainingEmail}?subject=${encodeURIComponent(`Informazioni: ${course.title}`)}`}><Mail size={17} aria-hidden="true" />{gicoContact.trainingEmail}</a></li>
               <li><a href={gicoContact.phoneHref}><Phone size={17} aria-hidden="true" />{gicoContact.phone}</a></li>
+              <li><a href={gicoContact.areas.formazione.whatsappHref} target="_blank" rel="noopener noreferrer"><MessageCircle size={17} aria-hidden="true" />WhatsApp Formazione {gicoContact.areas.formazione.mobile}<span className="visually-hidden"> (si apre in una nuova scheda)</span></a></li>
             </ul>
           </div>
         </aside>

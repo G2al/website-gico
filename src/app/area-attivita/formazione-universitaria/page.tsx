@@ -21,7 +21,7 @@ export default function UniversityTrainingPage() {
   return <InstitutionalPage
     title="Formazione Universitaria e Post-universitaria"
     overline="Centro Studi, Orientamento e Formazione Professionale “Edoardo Apicella”"
-    intro="In collaborazione con università telematiche, accompagniamo studenti e professionisti nella scelta di corsi di laurea, master, corsi di perfezionamento e percorsi di alta formazione."
+    intro="Dal 2014, in convenzione con università telematiche, accompagniamo studenti e professionisti nella scelta di corsi di laurea, master, corsi di perfezionamento e percorsi di alta formazione."
     path="/area-attivita/formazione-universitaria"
     parent={{ label: "Centro di Formazione", href: "/centro-di-formazione" }}
     sections={[{ id: "accompagnamento", label: "Il nostro accompagnamento" }, { id: "scuola-pa", label: "Scuola e Pubblica Amministrazione" }]}

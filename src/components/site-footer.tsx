@@ -51,9 +51,9 @@ export function SiteFooter() {
             <p><strong>Sede legale e operativa</strong><br />{gicoContact.street}<br />{gicoContact.postalCode} {gicoContact.city}</p>
             <dl>
               <div><dt>Telefono/Fax</dt><dd><a href={gicoContact.phoneHref}>{gicoContact.phone}</a></dd></div>
-              <div><dt>WhatsApp</dt><dd><a href={gicoContact.whatsappHref} target="_blank" rel="noopener noreferrer">{gicoContact.whatsapp}</a></dd></div>
-              <div><dt>Email</dt><dd><a href={`mailto:${gicoContact.email}`}>{gicoContact.email}</a></dd></div>
-              <div><dt>Formazione</dt><dd><a href={`mailto:${gicoContact.trainingEmail}`}>{gicoContact.trainingEmail}</a></dd></div>
+              <div><dt>Assistenza</dt><dd><a href={gicoContact.areas.assistenza.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp {gicoContact.areas.assistenza.mobile}</a><br /><a href={`mailto:${gicoContact.areas.assistenza.email}`}>{gicoContact.areas.assistenza.email}</a></dd></div>
+              <div><dt>Formazione</dt><dd><a href={gicoContact.areas.formazione.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp {gicoContact.areas.formazione.mobile}</a><br /><a href={`mailto:${gicoContact.areas.formazione.email}`}>{gicoContact.areas.formazione.email}</a></dd></div>
+              <div><dt>Email generale</dt><dd><a href={`mailto:${gicoContact.email}`}>{gicoContact.email}</a></dd></div>
               <div><dt>PEC</dt><dd><a href={`mailto:${gicoContact.pec}`}>{gicoContact.pec}</a></dd></div>
             </dl>
           </address>

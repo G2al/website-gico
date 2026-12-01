@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { InstitutionalPage, DocumentCards } from "@/components/institutional-page";
 import { certificates, centreNames, socialCentre, trainingCentre, trainingRecognitions } from "@/lib/institutional-content";
+import { PartnerCards } from "@/components/partner-cards";
 import "@/components/training-pages.css";
 import "./authorizations.css";
 
@@ -44,15 +45,15 @@ export default function AuthorizationsPage() {
           </div>
           <div className="recognitions-group">
             <h3>Centri autorizzati</h3>
-            <ul className="recognitions">{trainingRecognitions.centres.map(item => <li key={item.name}><strong>{item.name}</strong><span>{item.text}</span></li>)}</ul>
+            <PartnerCards partners={trainingRecognitions.centres} headingLevel={3} />
           </div>
           <div className="recognitions-group">
             <h3>Convenzioni</h3>
-            <ul className="recognitions">{trainingRecognitions.agreements.map(item => <li key={item.name}><strong>{item.name}</strong><span>{item.text}</span></li>)}</ul>
+            <PartnerCards partners={trainingRecognitions.agreements} headingLevel={3} />
           </div>
           <div className="recognitions-group">
             <h3>Formazione universitaria</h3>
-            <p className="authorizations-note">Collaborazioni con università telematiche per corsi di laurea, master, perfezionamenti e percorsi di alta formazione.</p>
+            <p className="authorizations-note">Dal 2014, convenzioni con università telematiche per corsi di laurea, master, perfezionamenti e percorsi di alta formazione.</p>
           </div>
         </div>
       </div>
